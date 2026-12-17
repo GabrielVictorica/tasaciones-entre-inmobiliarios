@@ -109,7 +109,6 @@
       ],
       "debilidades": [
         "Tiene un solo dormitorio.",
-        "Para sumar otro hace falta obra: hacia arriba, o hacia atrás, con los dormitorios en puntas opuestas.",
         "El único baño interior está en la suite.",
         "El dormitorio está al frente y en verano recibe más calor."
       ],
@@ -244,10 +243,11 @@
       "rotulo": "Mi mirada",
       "titulo": "Mi *conclusión*",
       "parrafos": [
-        "Lo mejor de esta casa es cómo está hecha: buenos materiales, espacios grandes y mucha luz. Es para una pareja sin hijos en casa, que prefiere un living, una cocina y un quincho amplios antes que más dormitorios.",
-        "Roca es un mercado muy particular: casas parecidas se publican a precios muy distintos. Por eso miré qué puede comprar hoy alguien con ese dinero, y en cuánto se vendió de verdad una casa nueva en barrio privado."
+        "Es una casa nueva y muy bien hecha, con un living, una cocina y un quincho amplios. Tiene un solo dormitorio. Se puede ampliar, pero quien busca una casa a estrenar, por lo general, quiere mudarse sin hacer obra. Además, con los dormitorios en puntas opuestas, la ampliación puede llegar a dar sensación de incomodidad.",
+        "Por eso, más que el valor del metro, miré el precio final. Quien hoy tiene entre USD 160.000 y 180.000 para comprar puede elegir entre casas como las de la tabla, y otras que hay en el mercado, con dos o más dormitorios.",
+        "El valor que te propongo tiene en cuenta todo eso. Está por encima de la casa nueva que se vendió en Don Emilio, porque la tuya es más grande y tiene mejores terminaciones. Y es el más accesible de los que hoy se publican en tu barrio."
       ],
-      "frase": "A este valor, es *la primera que mira* quien busca en el barrio."
+      "frase": "Nueva y a buen valor: *la primera que mira* quien busca en Chacras del Sur."
     },
     {
       "tipo": "precios",
@@ -257,7 +257,7 @@
       "cierre": 155000,
       "neto": 150350,
       "moneda": "USD",
-      "como": "Son 150 m² a USD 1.033 el metro. Las siete casas de la tabla promedian USD 1.240, pero tienen más dormitorios y casi todos son precios pedidos. La vendida cerró un 10,7 % abajo de lo publicado."
+      "como": "Son 150 m² a USD 1.033 el metro. El promedio de la tabla es USD 1.240, pero casi todos son precios pedidos: la vendida cerró un 10,7 % abajo de lo publicado."
     },
     {
       "tipo": "staging",
